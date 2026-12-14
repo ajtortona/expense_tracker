@@ -1,0 +1,242 @@
+/* ==============================
+   GENERAL SETTINGS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: #E8D0A0;
+    color: #555555;
+    min-height: 100vh;
+}
+
+
+/* ==============================
+   DASHBOARD CONTAINER
+============================== */
+
+.dashboard {
+    width: 90%;
+    max-width: 1250px;
+    margin: 40px auto;
+}
+
+
+/* ==============================
+   PAGE HEADER
+============================== */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.eyebrow {
+    color: #76582F;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.page-header h1 {
+    font-size: 36px;
+    color: #76582F;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #71634F;
+}
+
+
+/* BACK BUTTON */
+
+.back-link {
+    text-decoration: none;
+    background-color: #8999B8;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    background-color: #7183A5;
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   SUMMARY CARDS
+============================== */
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background-color: #FFFFFF;
+    padding: 28px;
+    border-radius: 18px;
+    border: 3px solid #76582F;
+    box-shadow: 4px 5px 0px rgba(118, 88, 47, 0.15);
+}
+
+.summary-card p {
+    font-size: 15px;
+    color: #71634F;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.summary-card h2 {
+    font-size: 27px;
+    color: #76582F;
+    overflow-wrap: anywhere;
+}
+
+
+/* CARD ACCENTS */
+
+.income-card {
+    border-top: 8px solid #8999B8;
+}
+
+.expense-card {
+    border-top: 8px solid #C58B72;
+}
+
+.balance-card {
+    border-top: 8px solid #76582F;
+}
+
+
+/* ==============================
+   CHART CONTAINERS
+============================== */
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 22px;
+}
+
+.chart-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 18px;
+    border: 3px solid #76582F;
+    box-shadow: 4px 5px 0px rgba(118, 88, 47, 0.15);
+}
+
+.card-heading {
+    margin-bottom: 25px;
+}
+
+.card-heading h3 {
+    color: #76582F;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.card-heading p {
+    color: #888888;
+    font-size: 13px;
+}
+
+
+/* CHART SIZE */
+
+.chart-area {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
+
+
+/* EMPTY CATEGORY MESSAGE */
+
+.empty-note {
+    text-align: center;
+    color: #888888;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+
+/* ==============================
+   FOOTNOTE
+============================== */
+
+.footnote {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #76582F;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media screen and (max-width: 900px) {
+
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .dashboard {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-header h1 {
+        font-size: 28px;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-card h2 {
+        font-size: 23px;
+    }
+
+    .chart-card {
+        padding: 18px;
+    }
+
+    .chart-area {
+        height: 260px;
+    }
+
+}

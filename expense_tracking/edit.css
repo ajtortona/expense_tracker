@@ -1,0 +1,130 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F3F0E8;
+    color: #383A55;
+}
+
+/* MAIN CONTAINER */
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color:#E4CA9B;
+}
+
+/* FORM CONTAINER */
+.form-wrapper {
+    background-color: #765A26;
+    width: 100%;
+    max-width: 800px;
+    padding: 27px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(56, 58, 85, 0.12);
+}
+
+/* HEADER WITH IMAGE */
+h1 {
+    background-image: url("editmocha.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color:#E4CA9B;
+    color-scheme: initial;
+    font-size: 38px;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border-style: groove;
+    border-color: #383A55;
+}
+
+/* FORM LAYOUT */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* INPUT FIELDS AND DROPDOWN */
+input,
+select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #D8D1C3;
+    border-radius: 7px;
+    font-size: 15px;
+    color: #383A55;
+    background-color: #FAF9F6;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* INPUT FOCUS */
+input:focus,
+select:focus {
+    border-color: #765A26;
+    background-color: #FFFFFF;
+}
+
+/* BUTTON CONTAINER */
+.btn-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+/* UPDATE BUTTON */
+.btn {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #8498B6;
+    padding: 14px;
+    border: 1px solid #8498B6;
+    border-radius: 7px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* UPDATE BUTTON HOVER */
+.btn:hover {
+    background-color: #FFFFFF;
+    color: #2e2f3e;
+}
+
+/* CANCEL BUTTON */
+.btn-box a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: #E4CA9B;
+    padding: 14px;
+    border: 1px solid #E4CA9B;
+    border-radius: 7px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* CANCEL BUTTON HOVER */
+.btn-box a:hover {
+    background-color: #8D2938;
+    color: #f1e7d5;
+}
+

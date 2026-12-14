@@ -1,0 +1,212 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F3F0E8;
+    color: #383A55;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 27px;
+    background-color: #765A26;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(56, 58, 85, 0.12);
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    background-image: url("money.jpg");
+    background-size: cover;
+    padding: auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-style:dotted;
+    border-color: #765A26;
+
+    color: #FFFFFF;
+    font-size: 39px;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px 90px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular',
+        'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+
+/* HEADER ARROWS */
+.arrow {
+    text-decoration: none;
+    color: #E4CA9B;
+    font-size: 25px;
+    padding: 8px 15px;
+    border: 1px solid #E4CA9B;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.arrow:hover {
+    background-color: #8498B6;
+    color: #FFFFFF;
+}
+
+/* DECORATIVE BAND */
+.band {
+    height: 5px;
+    background-color: #E4CA9B;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+/* BALANCE BOX */
+.bal {
+    background-color: #FFFFFF;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    border-style: groove;
+    border-color: #383A55;
+    margin-bottom: 25px;
+}
+
+#balance {
+    color: #383A55;
+    font-size: 39px;
+    font-weight: bold;
+}
+
+.bal p {
+    color: #765A26;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FAF9F6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* TABLE HEADERS */
+th {
+    background-color: #383A55;
+    color: #FFFFFF;
+    padding: 15px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* TABLE CONTENT */
+td {
+    padding: 15px;
+    text-align: center;
+    color: #383A55;
+    border-bottom: 1px solid #D8D1C3;
+    font-size: 14px;
+}
+
+tr:hover td {
+    background-color: #EAE5D9;
+}
+
+/* SORTING LINKS */
+.sort {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.arr {
+    font-size: 11px;
+    margin-left: 4px;
+}
+
+/* INCOME AND EXPENSE COLORS */
+.pos {
+    color: #477A58;
+    font-weight: bold;
+}
+
+.neg {
+    color: #8D2938;
+    font-weight: bold;
+}
+
+/* EDIT AND DELETE LINKS */
+td a {
+    text-decoration: none;
+    color: #8498B6;
+    margin: 0 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+td a:hover {
+    color: #765A26;
+}
+
+td .btn-delete {
+    color: #8D2938;
+}
+
+/* ACTION BUTTONS */
+.actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.actions a {
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+/* ADD BUTTON */
+.actions a:first-child {
+    color: #FFFFFF;
+    background-color: #8498B6;
+    border: 1px solid #8498B6;
+}
+
+.actions a:first-child:hover {
+    background-color: #FFFFFF;
+    color: #383A55;
+}
+
+/* DELETE ALL BUTTON */
+.actions .btn-deleteall {
+    color: #8D2938;
+    background-color: #F3F0E8;
+    border: 1px solid #D8D1C3;
+}
+
+.actions .btn-deleteall:hover {
+    background-color: #8D2938;
+    color: #FFFFFF;
+}
+
