@@ -1,6 +1,6 @@
-<?php 
+<?php
 
-include "config.php"; 
+include "config.php";
 
 ?>
 
@@ -11,7 +11,7 @@ include "config.php";
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NEW ENTRY</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="add.css">
 </head>
 
 <body>
@@ -20,7 +20,7 @@ include "config.php";
             <h1> NEW ENTRY </h1>
             <form method="POST" action="action.php">
                 <input type="text" name="category" placeholder="e.g. Allowance, Grocery, Bills." required>
-                
+
                 <select name="type">
                     <option value="expense">Expense (−)</option>
                     <option value="income">Income (+)</option>

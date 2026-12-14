@@ -88,7 +88,6 @@ while ($row = mysqli_fetch_assoc($categoryQuery)) {
     $categoryLabels[] = $row['category'];
 
     $categoryTotals[] = (float)$row['total'];
-
 }
 
 
@@ -96,7 +95,8 @@ while ($row = mysqli_fetch_assoc($categoryQuery)) {
 // CURRENCY FORMAT
 // ==============================
 
-function peso($amount) {
+function peso($amount)
+{
     return '₱' . number_format($amount, 2);
 }
 
@@ -276,8 +276,6 @@ function peso($amount) {
     <!-- JAVASCRIPT -->
 
     <script>
-
-
         // PHP DATA TO JAVASCRIPT
 
         const monthLabels = <?= json_encode($monthLabels) ?>;
@@ -418,8 +416,6 @@ function peso($amount) {
             });
 
         }
-
-
     </script>
 
 

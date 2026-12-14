@@ -15,11 +15,12 @@ $query = mysqli_query($conn, "SELECT * FROM tracker_tbl ORDER BY $sort $order");
 $total = mysqli_fetch_row(mysqli_query($conn, "SELECT COALESCE(SUM(balance), 0) FROM tracker_tbl"))[0];
 
 // Builds a sortable header link with an arrow
-function sortLink($col, $label)
+function sortLink(string $col, string $label)
 {
     global $sort, $order;
     $nextOrder = ($sort === $col && $order === 'asc') ? 'desc' : 'asc';
-    $arrow = ($sort === $col) ? ($order === 'asc' ? '▲' : '▼') : '▲▼';
+    $arrow = ($sort === $col) ? ($order === 'asc' ? '▲' : '▼') : '';
+
     return "<a href='?sort=$col&order=$nextOrder' class='sort'>$label <span class='arr'>$arrow</span></a>";
 }
 
@@ -34,7 +35,7 @@ function sortLink($col, $label)
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EXPENSE TRACKER</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="tracker.css" />
 </head>
 
 <body>
@@ -43,21 +44,21 @@ function sortLink($col, $label)
 
         <!-- Header : Tittle and Arrows -->
 
-       <div class="header">
+        <div class="header">
 
-    <a href="home.php" class="arrow">
-        &larr;
-    </a>
+            <a href="homepage.php" class="arrow">
+                &larr;
+            </a>
 
-    <div>
-        <h1>EXPENSE TRACKER</h1>
-    </div>
+            <div>
+                <h1>EXPENSE TRACKER</h1>
+            </div>
 
-    <a href="overview.php" class="arrow">
-        Overview →
-    </a>
+            <a href="overview.php" class="arrow">
+                &rarr;
+            </a>
 
-</div>
+        </div>
 
         <div class="band"></div>
 
